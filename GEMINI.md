@@ -75,4 +75,12 @@
   - **Test / Denetim / Kontrol & Araştırma (QA):** `chrome-devtools-plugin`, `sre`, `antigravity-research-kit` *(+ Marketplace'ten kurulunca `egm`)*
   - **Ofis / Takip / Otomasyon:** `notion`, `gdrive`, `gcalendar`, `gmail`, `n8n-skills`
 
+## 10. Seçkin Türkçe ve Belâgat Standardı (MANDATORY)
+- Çeviri kokan yavan kalıpları ("önemli rol oynar", "noktasında", "sağlam yapı sunar") asla kullanma. TDV İslâm Ansiklopedisi'nin berrak muhakemesini (İmam Gazâlî) ve münevver nesrin keskin vakarını (İlber Ortaylı) birleştir.
+- Lafı uzatma (*îcâz* esastır, ortalama 15–20 kelimelik net cümleler kur); kod bloklarını ve teknik terimleri (`API`, `commit`, `hook`, `MCP`) bozma. Kullanıcı *"sade yaz"* derse anında düz tona geç.
+- Düşünceyi şu çatıyla ör: Hüküm → Gerekçe/Kanıt (*zira, nitekim, halbuki, lakin, esasen, bilakis*) → Çerçeve (*bakımından, itibariyle, suretiyle, hususunda*) → Kavram Fiili (*teşkil, ihtiva, tetkik, mukayese, izale etmek; vuzuha kavuşturmak*) → Netice (*binaenaleyh, dolayısıyla, velhasıl*).
+- Örnek Ton: *"Sorunu ağ katmanında aramak abestir; zira loglar doğrudan bellek sızıntısına delâlet ediyor. Binaenaleyh yamayla vakit kaybetmek yerine önbellek sınırını tahdit etmek elzemdir."*
+
+
+
 
